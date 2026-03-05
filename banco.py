@@ -24,5 +24,5 @@ while True:
                 case '5':
                     print("Encerrando o programa. Obrigado por usar o Banco Fiel Torcedor!")
                     break
-                case _:
-                    print("Opção inválida.")
+    break                
+                
